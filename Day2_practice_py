@@ -1,0 +1,22 @@
+Student =[{"Name":"John","marks":78},
+          {"Name":"Heather","marks":63},
+          {"name": "Karthik", "marks": 92},
+    {"name": "Meena", "marks": 55},
+    {"name": "Ravi", "marks": 67},
+    {"name": "Sneha", "marks": 38},
+]
+
+def Average_marks(student.list):
+               Total=0
+        for student in student_list:
+               Total +=Student["marks"]
+              return Total / len(student.list)
+
+Topper =[s("name") for s in student if s("marks")>60]
+sorted_students = sorted(students, key=lambda s: s["marks"], reverse=True)
+print("----- Class Summary -----")
+print(f"Average marks: {average_marks(students):.2f}")
+print(f"Students above 60: {toppers}")
+print("\nRanking (highest to lowest):")
+for rank, s in enumerate(sorted_students, start=1):
+    print(f"{rank}. {s['name']} - {s['marks']}")
